@@ -10,3 +10,7 @@ mp load RPMap
 
 to save a map you have to do ```mp save "Here what do you want to call the map"```, once you do this, you will find in the maps folder the yml file ```C:\Users\Acer\AppData\Roaming\EXILED\Configs\MapEditorReborn```
 
+## Example
+
+mp save RPMap
+
