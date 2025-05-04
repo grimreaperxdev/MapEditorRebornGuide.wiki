@@ -1,4 +1,4 @@
-# How do I install MapEditorReborn on my server?
+# <h1 align="center">How do I install MapEditorReborn on my server?</h1>
 ## <h1 align="center">LabAPI Guide</h1>
 
 
