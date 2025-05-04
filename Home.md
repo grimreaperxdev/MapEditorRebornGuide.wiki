@@ -4,3 +4,7 @@ Welcome to the MapEditorReborn wiki!, for now it is a community guide, but I hop
 ## Writer Information
 
 to contribute to the guide you must write privately to grimreaperx__, please do not abuse.
+
+## Info
+
+In the wiki you can find all kind of help, in the client side, unity and code side. The wiki is written in markdown.
