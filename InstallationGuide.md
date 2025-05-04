@@ -1,0 +1,1 @@
+To install schematics/maps you need ProjectMER, installable [here](https://https://github.com/Michal78900/ProjectMER.com)
