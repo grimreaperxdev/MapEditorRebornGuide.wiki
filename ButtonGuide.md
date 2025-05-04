@@ -18,6 +18,6 @@ to create an interactable button you need to record the interaction with the but
         {
             if (ev.Button.Type == ItemType.Adrenaline)
             {
-                log.info("Someone touched a button!");
+                Log.Info("Someone touched a button!");
             }
         }
