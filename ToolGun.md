@@ -9,3 +9,7 @@ to get a toolgun you have to do a command in the admin console ```mp tg```, this
 # How a toolgun works
 
 To use a toolgun you need to equip it, to change mode you need to click the "F" button, there are two modes, spawn and delete, spawn allows you to create anything that is in the list an object in front of you, for example a primitive, to delete it just change mode by clicking "F", with the toolgun you can also select a schematic, to do this you need to be in "CREATING" mode, once you have done this, aim the toolgun at a schematic and then select it, you can see if you are in the right mode if the toolgun light is on or not.
+
+# Tutorial Videos
+
+[https://youtu.be/ZBLvyFeto4U](https://youtu.be/ZBLvyFeto4U)
